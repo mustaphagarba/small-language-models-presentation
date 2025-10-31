@@ -1,0 +1,73 @@
+---
+title: "From Bigger to Smaller"
+subtitle: "Exploring Small Language Models for Specialised Purposes"
+author: "Mustapha M Garba"
+format: revealjs
+theme: [default, dark]
+transition: fade
+logo: leternal-favicon.png
+---
+
+## Welcome
+
+### From Bigger to Smaller  
+#### Exploring Small Language Models for Specialised Purposes  
+#### Presented by Mustapha M Garba
+
+DevFest Kano, December 2025
+
+---
+
+## Session Goals
+
+- Understand why small models matter
+- Learn how to fine-tune them for specific tasks
+- Explore deployment strategies for mobile and edge
+- See a demo using Hausa intent classification
+
+## The Shift from Big to Small
+
+::: columns
+:::: column
+**Big Models**  
+- General-purpose  
+- High compute cost  
+- Often overkill for narrow tasks
+::::
+
+:::: column
+**Small Models**  
+- Task-specific  
+- Fast and efficient  
+- Easier to deploy and control
+:::  
+
+---
+
+## Why Small Models Matter
+
+- ⚡ Faster inference  
+- 📱 Mobile-friendly  
+- 🔒 Better privacy  
+- 💸 Lower cost  
+- 🎯 More control over outputs
+
+---
+
+## Use Cases for Specialised Small Models
+
+- Hausa intent classification for local services  
+- Medical triage bots in low-resource clinics  
+- Legal document summarisation  
+- Customer support in niche industries  
+- Offline translation for rural communities
+
+---
+
+## Spotlight on Hausa
+
+**Why Hausa?**  
+- Spoken by 50+ million people  
+- Underrepresented in mainstream NLP  
+- Rich morphology and tone  
+- Frequent code-switching with English
