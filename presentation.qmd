@@ -3,7 +3,7 @@ title: "From Bigger to Smaller"
 subtitle: "Exploring Small Language Models for Specialised Purposes"
 author: "Mustapha M Garba"
 format: revealjs
-theme: [default, dark]
+theme: solarized
 transition: fade
 logo: leternal-favicon.png
 ---
@@ -71,3 +71,121 @@ DevFest Kano, December 2025
 - Underrepresented in mainstream NLP  
 - Rich morphology and tone  
 - Frequent code-switching with English
+
+---
+
+## Important Question: What Makes A Model Small?
+
+- Fewer Parameters
+- Pruned (aka 'distilled') architectures
+- Optimised for mobile or other limited resource deployments
+- Examples: DistilBERT, BGE-Small, TinyLlama, Qwen2, OpenELM
+
+---
+
+## Trade-Offs to Consider
+
+::: columns
+:::: column
+**Pros**  
+- Speed  
+- Cost  
+- Simplicity
+::::
+
+:::: column
+**Cons**  
+- Lower generalisation  
+- May need more tuning  
+- Limited context window
+:::  
+
+---
+
+---
+
+## Building Small Models: Technical Foundations
+
+Small models aren’t just smaller versions of big ones—they’re purpose-built for speed, efficiency, and narrow tasks. Let’s explore how to build them.
+
+---
+
+## Starting Points: Small Model Families
+
+- 🧠 DistilBERT: distilled from BERT, multilingual support
+- 🐦 TinyLlama: compact LLM trained on open data
+- 🔍 BGE-small: tuned for semantic search and retrieval
+- 📱 MobileBERT: optimized for mobile inference
+
+---
+
+## Fine-Tuning with Small Datasets
+
+**Strategies for low-resource settings:**
+
+- Transfer learning from multilingual base models
+- Use adapter layers or LoRA for efficient updates
+- Freeze most layers, tune only the top
+- Augment data with back-translation or synthetic samples
+
+---
+
+## Tokenisation for Specialised Domains
+
+**Why it matters:**
+
+- Subword tokenisers may split Hausa words poorly
+- Tone and morphology affect meaning
+- Code-switching introduces hybrid tokens
+
+**Solutions:**
+
+- Extend tokenizer vocab with Hausa corpus
+- Train SentencePiece on mixed Hausa-English data
+- Normalize spelling and diacritics before training
+
+---
+
+## Evaluation: Accuracy vs Efficiency
+
+**Metrics to track:**
+
+- Accuracy and F1 by intent class
+- Inference latency (ms)
+- Model size (MB)
+- Token coverage and OOV rate
+
+**Tools:**
+
+- 🤖 `evaluate` from Hugging Face
+- 📊 Confusion matrix for error analysis
+- 🧪 Human-in-the-loop validation for tone and dialect
+
+---
+
+## Real-World Example: Hausa Intent Classifier
+
+**Task:** Classify utterances into 5 intents  
+**Model:** DistilBERT (66M params)  
+**Dataset:** ~2,000 Hausa sentences  
+**Results:**
+
+- Accuracy: 85%  
+- Inference latency: <200ms  
+- Model size: ~65MB  
+- Deployment: Android via ONNX
+
+---
+
+## Demo Preview: Fine-Tuning in Action
+
+We’ll walk through:
+
+1. Tokenising Hausa text  
+2. Fine-tuning DistilBERT  
+3. Evaluating predictions  
+4. Exporting for mobile deployment
+
+👉 Stay tuned for the live walkthrough in the next section.
+
+---
