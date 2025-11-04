@@ -5,6 +5,10 @@ author: "Mustapha M Garba"
 format: revealjs
 theme: solarized
 transition: fade
+code-line-numbers: true
+code-fold: true
+code-tools: true
+execute: true
 logo: leternal-favicon.png
 ---
 
@@ -102,8 +106,6 @@ DevFest Kano, December 2025
 
 ---
 
----
-
 ## Building Small Models: Technical Foundations
 
 Small models aren’t just smaller versions of big ones—they’re purpose-built for speed, efficiency, and narrow tasks. Let’s explore how to build them.
@@ -112,10 +114,10 @@ Small models aren’t just smaller versions of big ones—they’re purpose-buil
 
 ## Starting Points: Small Model Families
 
-- 🧠 DistilBERT: distilled from BERT, multilingual support
-- 🐦 TinyLlama: compact LLM trained on open data
-- 🔍 BGE-small: tuned for semantic search and retrieval
-- 📱 MobileBERT: optimized for mobile inference
+- DistilBERT: distilled from BERT, multilingual support
+- TinyLlama: compact LLM trained on open data
+- BGE-small: tuned for semantic search and retrieval
+- MobileBERT: optimized for mobile inference
 
 ---
 
@@ -157,9 +159,9 @@ Small models aren’t just smaller versions of big ones—they’re purpose-buil
 
 **Tools:**
 
-- 🤖 `evaluate` from Hugging Face
-- 📊 Confusion matrix for error analysis
-- 🧪 Human-in-the-loop validation for tone and dialect
+- `evaluate` from Hugging Face
+- Confusion matrix for error analysis
+- Human-in-the-loop validation for tone and dialect
 
 ---
 
@@ -186,6 +188,91 @@ We’ll walk through:
 3. Evaluating predictions  
 4. Exporting for mobile deployment
 
-👉 Stay tuned for the live walkthrough in the next section.
+Stay tuned for the live walkthrough in the next section.
+
 
 ---
+
+## Demo: Fine-Tuning a Small Model for Hausa
+
+Let’s walk through how to fine-tune DistilBERT for Hausa intent classification using a small dataset.
+
+---
+
+## Step 1: Load Sample Hausa Dataset
+
+```python
+from datasets import Dataset
+
+data = {
+    "text": [
+        "Kana lafiya?", 
+        "Zan sayi magani", 
+        "Ina asibiti kusa da nan?", 
+        "Ina bukatar taimako", 
+        "Sannu, yaya aiki?"
+    ],
+    "label": [0, 1, 2, 3, 0]  # 0: greeting, 1: purchase, 2: location_query, 3: help_request
+}
+
+dataset = Dataset.from_dict(data)
+dataset = dataset.train_test_split(test_size=0.2)
+dataset["train"].to_pandas()
+
+from transformers import AutoTokenizer, Trainer, TrainingArguments
+
+tokenizer = AutoTokenizer.from_pretrained("distilbert-base-multilingual-cased")
+
+def tokenize(batch):
+    return tokenizer(batch["text"], padding=True, truncation=True)
+
+tokenized_dataset = dataset.map(tokenize, batched=True)
+tokenizer.tokenize("Kana lafiya?")
+
+from transformers import AutoModelForSequenceClassification
+
+model = AutoModelForSequenceClassification.from_pretrained(
+    "distilbert-base-multilingual-cased", num_labels=4
+)
+import evaluate
+
+accuracy = evaluate.load("accuracy")
+
+def compute_metrics(eval_pred):
+    logits, labels = eval_pred
+    predictions = logits.argmax(axis=-1)
+    return accuracy.compute(predictions=predictions, references=labels)
+
+training_args = TrainingArguments(
+    output_dir="./results",
+    evaluation_strategy="epoch",
+    per_device_train_batch_size=4,
+    per_device_eval_batch_size=4,
+    num_train_epochs=3,
+    logging_dir="./logs",
+    logging_steps=10,
+)
+
+trainer = Trainer(
+    model=model,
+    args=training_args,
+    train_dataset=tokenized_dataset["train"],
+    eval_dataset=tokenized_dataset["test"],
+    tokenizer=tokenizer,
+    compute_metrics=compute_metrics,
+)
+
+trainer.train()
+
+def predict(text):
+    inputs = tokenizer(text, return_tensors="pt", truncation=True, padding=True)
+    outputs = model(**inputs)
+    predicted_class = outputs.logits.argmax().item()
+    return predicted_class
+
+predict("Ina bukatar taimako")  # Expected: 3 (help_request)
+
+model.save_pretrained("hausa-intent-model")
+tokenizer.save_pretrained("hausa-intent-model")
+```
+
