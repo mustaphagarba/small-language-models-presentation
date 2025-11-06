@@ -8,7 +8,11 @@ transition: fade
 code-line-numbers: true
 code-fold: true
 code-tools: true
-execute: true
+execute: 
+    cache: true
+    echo: false
+    warning: false
+    message: false
 logo: leternal-favicon.png
 ---
 
@@ -276,3 +280,48 @@ model.save_pretrained("hausa-intent-model")
 tokenizer.save_pretrained("hausa-intent-model")
 ```
 
+---
+
+## Optional Step: Quantization
+
+**Why Quantize?**
+- Reduce model size by ~50%
+- Speed up inference on mobile/edge
+- Lower memory and power usage
+
+**Techniques:**
+- Dynamic quantization (fast, easy)
+- Static quantization (requires calibration data)
+- Post-training vs. quantization-aware training
+
+---
+
+## Quantization Example (Hausa Model)
+
+```python
+from optimum.intel import IncQuantizer, IncQuantizationConfig
+
+quantizer = IncQuantizer.from_pretrained("hausa-intent-model")
+
+quant_config = IncQuantizationConfig(
+    approach="dynamic",
+    dtype="int8"
+)
+
+quantizer.quantize(
+    quantization_config=quant_config,
+    save_directory="hausa-intent-model-quantized"
+)
+```
+
+---
+
+## Mobile Deployment - Why It Matters
+
+- Run models offline on Android devices
+
+- Low latency for real-time apps
+
+- Privacy: no need to send data to cloud or fiddle with NDPR compliance
+
+- Accessibility in areas with poor connectivity

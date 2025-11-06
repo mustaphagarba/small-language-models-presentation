@@ -6,7 +6,7 @@
 <script src="presentation_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="presentation_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="presentation_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="presentation_files/libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+<link href="presentation_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.8.25">
 
   <meta name="author" content="Mustapha M Garba">
@@ -28,8 +28,74 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      { color: #003b4f; background-color: #f1f3f5; }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span { color: #003b4f; } /* Normal */
+    code span.al { color: #ad0000; } /* Alert */
+    code span.an { color: #5e5e5e; } /* Annotation */
+    code span.at { color: #657422; } /* Attribute */
+    code span.bn { color: #ad0000; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #20794d; } /* Char */
+    code span.cn { color: #8f5902; } /* Constant */
+    code span.co { color: #5e5e5e; } /* Comment */
+    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
+    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
+    code span.dt { color: #ad0000; } /* DataType */
+    code span.dv { color: #ad0000; } /* DecVal */
+    code span.er { color: #ad0000; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #ad0000; } /* Float */
+    code span.fu { color: #4758ab; } /* Function */
+    code span.im { color: #00769e; } /* Import */
+    code span.in { color: #5e5e5e; } /* Information */
+    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
+    code span.op { color: #5e5e5e; } /* Operator */
+    code span.ot { color: #003b4f; } /* Other */
+    code span.pp { color: #ad0000; } /* Preprocessor */
+    code span.sc { color: #5e5e5e; } /* SpecialChar */
+    code span.ss { color: #20794d; } /* SpecialString */
+    code span.st { color: #20794d; } /* String */
+    code span.va { color: #111111; } /* Variable */
+    code span.vs { color: #20794d; } /* VerbatimString */
+    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
-  <link rel="stylesheet" href="presentation_files/libs/revealjs/dist/theme/quarto-327cab17de08e4a17faa7d61f48ae591.css">
+  <link rel="stylesheet" href="presentation_files/libs/revealjs/dist/theme/quarto-832775eafbd512325564c8c290c39367.css">
   <link href="presentation_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="presentation_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="presentation_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -122,7 +188,7 @@
     }
   </style>
 </head>
-<body class="quarto-dark">
+<body class="quarto-light">
   <div class="reveal">
     <div class="slides">
 
@@ -143,7 +209,8 @@ Mustapha M Garba
 <h2>Welcome</h2>
 <h3 id="from-bigger-to-smaller">From Bigger to Smaller</h3>
 <h4 id="exploring-small-language-models-for-specialised-purposes">Exploring Small Language Models for Specialised Purposes</h4>
-<p>Presented by Mustapha M Garba DevFest Kano, December 2025</p>
+<h4 id="presented-by-mustapha-m-garba">Presented by Mustapha M Garba</h4>
+<p>DevFest Kano, December 2025</p>
 </section>
 <section id="session-goals" class="slide level2">
 <h2>Session Goals</h2>
@@ -153,7 +220,275 @@ Mustapha M Garba
 <li>Explore deployment strategies for mobile and edge</li>
 <li>See a demo using Hausa intent classification</li>
 </ul>
+</section>
+<section id="the-shift-from-big-to-small" class="slide level2">
+<h2>The Shift from Big to Small</h2>
+<div class="columns">
+<div class="column">
+<p><strong>Big Models</strong><br>
+- General-purpose<br>
+- High compute cost<br>
+- Often overkill for narrow tasks</p>
+</div><div class="column">
+<p><strong>Small Models</strong><br>
+- Task-specific<br>
+- Fast and efficient<br>
+- Easier to deploy and control</p>
+</div><hr><section id="why-small-models-matter" class="slide level2">
+<h2>Why Small Models Matter</h2>
+<ul>
+<li>⚡ Faster inference<br>
+</li>
+<li>📱 Mobile-friendly<br>
+</li>
+<li>🔒 Better privacy<br>
+</li>
+<li>💸 Lower cost<br>
+</li>
+<li>🎯 More control over outputs</li>
+</ul>
+<hr>
+</section><section id="use-cases-for-specialised-small-models" class="slide level2">
+<h2>Use Cases for Specialised Small Models</h2>
+<ul>
+<li>Hausa intent classification for local services<br>
+</li>
+<li>Medical triage bots in low-resource clinics<br>
+</li>
+<li>Legal document summarisation<br>
+</li>
+<li>Customer support in niche industries<br>
+</li>
+<li>Offline translation for rural communities</li>
+</ul>
+<hr>
+</section><section id="spotlight-on-hausa" class="slide level2">
+<h2>Spotlight on Hausa</h2>
+<p><strong>Why Hausa?</strong><br>
+- Spoken by 50+ million people<br>
+- Underrepresented in mainstream NLP<br>
+- Rich morphology and tone<br>
+- Frequent code-switching with English</p>
+<hr>
+</section><section id="important-question-what-makes-a-model-small" class="slide level2">
+<h2>Important Question: What Makes A Model Small?</h2>
+<ul>
+<li>Fewer Parameters</li>
+<li>Pruned (aka ‘distilled’) architectures</li>
+<li>Optimised for mobile or other limited resource deployments</li>
+<li>Examples: DistilBERT, BGE-Small, TinyLlama, Qwen2, OpenELM</li>
+</ul>
+<hr>
+</section><section id="trade-offs-to-consider" class="slide level2">
+<h2>Trade-Offs to Consider</h2>
+<div class="columns">
+<div class="column">
+<p><strong>Pros</strong><br>
+- Speed<br>
+- Cost<br>
+- Simplicity</p>
+</div><div class="column">
+<p><strong>Cons</strong><br>
+- Lower generalisation<br>
+- May need more tuning<br>
+- Limited context window</p>
+</div><hr><section id="building-small-models-technical-foundations" class="slide level2">
+<h2>Building Small Models: Technical Foundations</h2>
+<p>Small models aren’t just smaller versions of big ones—they’re purpose-built for speed, efficiency, and narrow tasks. Let’s explore how to build them.</p>
+<hr>
+</section><section id="starting-points-small-model-families" class="slide level2">
+<h2>Starting Points: Small Model Families</h2>
+<ul>
+<li>DistilBERT: distilled from BERT, multilingual support</li>
+<li>TinyLlama: compact LLM trained on open data</li>
+<li>BGE-small: tuned for semantic search and retrieval</li>
+<li>MobileBERT: optimized for mobile inference</li>
+</ul>
+<hr>
+</section><section id="fine-tuning-with-small-datasets" class="slide level2">
+<h2>Fine-Tuning with Small Datasets</h2>
+<p><strong>Strategies for low-resource settings:</strong></p>
+<ul>
+<li>Transfer learning from multilingual base models</li>
+<li>Use adapter layers or LoRA for efficient updates</li>
+<li>Freeze most layers, tune only the top</li>
+<li>Augment data with back-translation or synthetic samples</li>
+</ul>
+<hr>
+</section><section id="tokenisation-for-specialised-domains" class="slide level2">
+<h2>Tokenisation for Specialised Domains</h2>
+<p><strong>Why it matters:</strong></p>
+<ul>
+<li>Subword tokenisers may split Hausa words poorly</li>
+<li>Tone and morphology affect meaning</li>
+<li>Code-switching introduces hybrid tokens</li>
+</ul>
+<p><strong>Solutions:</strong></p>
+<ul>
+<li>Extend tokenizer vocab with Hausa corpus</li>
+<li>Train SentencePiece on mixed Hausa-English data</li>
+<li>Normalize spelling and diacritics before training</li>
+</ul>
+<hr>
+</section><section id="evaluation-accuracy-vs-efficiency" class="slide level2">
+<h2>Evaluation: Accuracy vs Efficiency</h2>
+<p><strong>Metrics to track:</strong></p>
+<ul>
+<li>Accuracy and F1 by intent class</li>
+<li>Inference latency (ms)</li>
+<li>Model size (MB)</li>
+<li>Token coverage and OOV rate</li>
+</ul>
+<p><strong>Tools:</strong></p>
+<ul>
+<li><code>evaluate</code> from Hugging Face</li>
+<li>Confusion matrix for error analysis</li>
+<li>Human-in-the-loop validation for tone and dialect</li>
+</ul>
+<hr>
+</section><section id="real-world-example-hausa-intent-classifier" class="slide level2">
+<h2>Real-World Example: Hausa Intent Classifier</h2>
+<p><strong>Task:</strong> Classify utterances into 5 intents<br>
+<strong>Model:</strong> DistilBERT (66M params)<br>
+<strong>Dataset:</strong> ~2,000 Hausa sentences<br>
+<strong>Results:</strong></p>
+<ul>
+<li>Accuracy: 85%<br>
+</li>
+<li>Inference latency: &lt;200ms<br>
+</li>
+<li>Model size: ~65MB<br>
+</li>
+<li>Deployment: Android via ONNX</li>
+</ul>
+<hr>
+</section><section id="demo-preview-fine-tuning-in-action" class="slide level2">
+<h2>Demo Preview: Fine-Tuning in Action</h2>
+<p>We’ll walk through:</p>
+<ol type="1">
+<li>Tokenising Hausa text<br>
+</li>
+<li>Fine-tuning DistilBERT<br>
+</li>
+<li>Evaluating predictions<br>
+</li>
+<li>Exporting for mobile deployment</li>
+</ol>
+<p>Stay tuned for the live walkthrough in the next section.</p>
+<hr>
+</section><section id="demo-fine-tuning-a-small-model-for-hausa" class="slide level2">
+<h2>Demo: Fine-Tuning a Small Model for Hausa</h2>
+<p>Let’s walk through how to fine-tune DistilBERT for Hausa intent classification using a small dataset.</p>
+<hr>
+</section><section id="step-1-load-sample-hausa-dataset" class="slide level2">
+<h2>Step 1: Load Sample Hausa Dataset</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href=""></a><span class="im">from</span> datasets <span class="im">import</span> Dataset</span>
+<span id="cb1-2"><a href=""></a></span>
+<span id="cb1-3"><a href=""></a>data <span class="op">=</span> {</span>
+<span id="cb1-4"><a href=""></a>    <span class="st">"text"</span>: [</span>
+<span id="cb1-5"><a href=""></a>        <span class="st">"Kana lafiya?"</span>, </span>
+<span id="cb1-6"><a href=""></a>        <span class="st">"Zan sayi magani"</span>, </span>
+<span id="cb1-7"><a href=""></a>        <span class="st">"Ina asibiti kusa da nan?"</span>, </span>
+<span id="cb1-8"><a href=""></a>        <span class="st">"Ina bukatar taimako"</span>, </span>
+<span id="cb1-9"><a href=""></a>        <span class="st">"Sannu, yaya aiki?"</span></span>
+<span id="cb1-10"><a href=""></a>    ],</span>
+<span id="cb1-11"><a href=""></a>    <span class="st">"label"</span>: [<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>, <span class="dv">0</span>]  <span class="co"># 0: greeting, 1: purchase, 2: location_query, 3: help_request</span></span>
+<span id="cb1-12"><a href=""></a>}</span>
+<span id="cb1-13"><a href=""></a></span>
+<span id="cb1-14"><a href=""></a>dataset <span class="op">=</span> Dataset.from_dict(data)</span>
+<span id="cb1-15"><a href=""></a>dataset <span class="op">=</span> dataset.train_test_split(test_size<span class="op">=</span><span class="fl">0.2</span>)</span>
+<span id="cb1-16"><a href=""></a>dataset[<span class="st">"train"</span>].to_pandas()</span>
+<span id="cb1-17"><a href=""></a></span>
+<span id="cb1-18"><a href=""></a><span class="im">from</span> transformers <span class="im">import</span> AutoTokenizer, Trainer, TrainingArguments</span>
+<span id="cb1-19"><a href=""></a></span>
+<span id="cb1-20"><a href=""></a>tokenizer <span class="op">=</span> AutoTokenizer.from_pretrained(<span class="st">"distilbert-base-multilingual-cased"</span>)</span>
+<span id="cb1-21"><a href=""></a></span>
+<span id="cb1-22"><a href=""></a><span class="kw">def</span> tokenize(batch):</span>
+<span id="cb1-23"><a href=""></a>    <span class="cf">return</span> tokenizer(batch[<span class="st">"text"</span>], padding<span class="op">=</span><span class="va">True</span>, truncation<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb1-24"><a href=""></a></span>
+<span id="cb1-25"><a href=""></a>tokenized_dataset <span class="op">=</span> dataset.<span class="bu">map</span>(tokenize, batched<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb1-26"><a href=""></a>tokenizer.tokenize(<span class="st">"Kana lafiya?"</span>)</span>
+<span id="cb1-27"><a href=""></a></span>
+<span id="cb1-28"><a href=""></a><span class="im">from</span> transformers <span class="im">import</span> AutoModelForSequenceClassification</span>
+<span id="cb1-29"><a href=""></a></span>
+<span id="cb1-30"><a href=""></a>model <span class="op">=</span> AutoModelForSequenceClassification.from_pretrained(</span>
+<span id="cb1-31"><a href=""></a>    <span class="st">"distilbert-base-multilingual-cased"</span>, num_labels<span class="op">=</span><span class="dv">4</span></span>
+<span id="cb1-32"><a href=""></a>)</span>
+<span id="cb1-33"><a href=""></a><span class="im">import</span> evaluate</span>
+<span id="cb1-34"><a href=""></a></span>
+<span id="cb1-35"><a href=""></a>accuracy <span class="op">=</span> evaluate.load(<span class="st">"accuracy"</span>)</span>
+<span id="cb1-36"><a href=""></a></span>
+<span id="cb1-37"><a href=""></a><span class="kw">def</span> compute_metrics(eval_pred):</span>
+<span id="cb1-38"><a href=""></a>    logits, labels <span class="op">=</span> eval_pred</span>
+<span id="cb1-39"><a href=""></a>    predictions <span class="op">=</span> logits.argmax(axis<span class="op">=-</span><span class="dv">1</span>)</span>
+<span id="cb1-40"><a href=""></a>    <span class="cf">return</span> accuracy.compute(predictions<span class="op">=</span>predictions, references<span class="op">=</span>labels)</span>
+<span id="cb1-41"><a href=""></a></span>
+<span id="cb1-42"><a href=""></a>training_args <span class="op">=</span> TrainingArguments(</span>
+<span id="cb1-43"><a href=""></a>    output_dir<span class="op">=</span><span class="st">"./results"</span>,</span>
+<span id="cb1-44"><a href=""></a>    evaluation_strategy<span class="op">=</span><span class="st">"epoch"</span>,</span>
+<span id="cb1-45"><a href=""></a>    per_device_train_batch_size<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb1-46"><a href=""></a>    per_device_eval_batch_size<span class="op">=</span><span class="dv">4</span>,</span>
+<span id="cb1-47"><a href=""></a>    num_train_epochs<span class="op">=</span><span class="dv">3</span>,</span>
+<span id="cb1-48"><a href=""></a>    logging_dir<span class="op">=</span><span class="st">"./logs"</span>,</span>
+<span id="cb1-49"><a href=""></a>    logging_steps<span class="op">=</span><span class="dv">10</span>,</span>
+<span id="cb1-50"><a href=""></a>)</span>
+<span id="cb1-51"><a href=""></a></span>
+<span id="cb1-52"><a href=""></a>trainer <span class="op">=</span> Trainer(</span>
+<span id="cb1-53"><a href=""></a>    model<span class="op">=</span>model,</span>
+<span id="cb1-54"><a href=""></a>    args<span class="op">=</span>training_args,</span>
+<span id="cb1-55"><a href=""></a>    train_dataset<span class="op">=</span>tokenized_dataset[<span class="st">"train"</span>],</span>
+<span id="cb1-56"><a href=""></a>    eval_dataset<span class="op">=</span>tokenized_dataset[<span class="st">"test"</span>],</span>
+<span id="cb1-57"><a href=""></a>    tokenizer<span class="op">=</span>tokenizer,</span>
+<span id="cb1-58"><a href=""></a>    compute_metrics<span class="op">=</span>compute_metrics,</span>
+<span id="cb1-59"><a href=""></a>)</span>
+<span id="cb1-60"><a href=""></a></span>
+<span id="cb1-61"><a href=""></a>trainer.train()</span>
+<span id="cb1-62"><a href=""></a></span>
+<span id="cb1-63"><a href=""></a><span class="kw">def</span> predict(text):</span>
+<span id="cb1-64"><a href=""></a>    inputs <span class="op">=</span> tokenizer(text, return_tensors<span class="op">=</span><span class="st">"pt"</span>, truncation<span class="op">=</span><span class="va">True</span>, padding<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb1-65"><a href=""></a>    outputs <span class="op">=</span> model(<span class="op">**</span>inputs)</span>
+<span id="cb1-66"><a href=""></a>    predicted_class <span class="op">=</span> outputs.logits.argmax().item()</span>
+<span id="cb1-67"><a href=""></a>    <span class="cf">return</span> predicted_class</span>
+<span id="cb1-68"><a href=""></a></span>
+<span id="cb1-69"><a href=""></a>predict(<span class="st">"Ina bukatar taimako"</span>)  <span class="co"># Expected: 3 (help_request)</span></span>
+<span id="cb1-70"><a href=""></a></span>
+<span id="cb1-71"><a href=""></a>model.save_pretrained(<span class="st">"hausa-intent-model"</span>)</span>
+<span id="cb1-72"><a href=""></a>tokenizer.save_pretrained(<span class="st">"hausa-intent-model"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section><section id="optional-step-quantization" class="slide level2">
+<h2>Optional Step: Quantization</h2>
+<p><strong>Why Quantize?</strong> - Reduce model size by ~50% - Speed up inference on mobile/edge - Lower memory and power usage</p>
+<p><strong>Techniques:</strong> - Dynamic quantization (fast, easy) - Static quantization (requires calibration data) - Post-training vs.&nbsp;quantization-aware training</p>
+<hr>
+</section><section id="quantization-example-hausa-model" class="slide level2">
+<h2>Quantization Example (Hausa Model)</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href=""></a><span class="im">from</span> optimum.intel <span class="im">import</span> IncQuantizer, IncQuantizationConfig</span>
+<span id="cb2-2"><a href=""></a></span>
+<span id="cb2-3"><a href=""></a>quantizer <span class="op">=</span> IncQuantizer.from_pretrained(<span class="st">"hausa-intent-model"</span>)</span>
+<span id="cb2-4"><a href=""></a></span>
+<span id="cb2-5"><a href=""></a>quant_config <span class="op">=</span> IncQuantizationConfig(</span>
+<span id="cb2-6"><a href=""></a>    approach<span class="op">=</span><span class="st">"dynamic"</span>,</span>
+<span id="cb2-7"><a href=""></a>    dtype<span class="op">=</span><span class="st">"int8"</span></span>
+<span id="cb2-8"><a href=""></a>)</span>
+<span id="cb2-9"><a href=""></a></span>
+<span id="cb2-10"><a href=""></a>quantizer.quantize(</span>
+<span id="cb2-11"><a href=""></a>    quantization_config<span class="op">=</span>quant_config,</span>
+<span id="cb2-12"><a href=""></a>    save_directory<span class="op">=</span><span class="st">"hausa-intent-model-quantized"</span></span>
+<span id="cb2-13"><a href=""></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section><section id="mobile-deployment---why-it-matters" class="slide level2">
+<h2>Mobile Deployment - Why It Matters</h2>
+<ul>
+<li><p>Run models offline on Android devices</p></li>
+<li><p>Low latency for real-time apps</p></li>
+<li><p>Privacy: no need to send data to cloud or fiddle with NDPR compliance</p></li>
+<li><p>Accessibility in areas with poor connectivity</p></li>
+</ul>
 
+</section>
+</div>
+</section>
+</div>
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
