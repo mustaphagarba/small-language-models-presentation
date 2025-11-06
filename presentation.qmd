@@ -325,3 +325,49 @@ quantizer.quantize(
 - Privacy: no need to send data to cloud or fiddle with NDPR compliance
 
 - Accessibility in areas with poor connectivity
+
+---
+
+## Deployment Options
+
+- ONNX Runtime Mobile
+-- Lightweight, optimized for Android/iOS
+
+- TensorFlow Lite
+-- Widely supported, integrates with Android Studio
+
+- Hybrid
+-- On-device for common tasks, cloud fallback for complex queries
+
+## Example - ONNX Export
+
+```python
+from transformers.onnx import export
+from pathlib import Path
+
+onnx_path = Path("onnx_model")
+onnx_path.mkdir(exist_ok=True)
+
+export(tokenizer, model, onnx_path)
+```
+
+```kotlin
+val session = OrtEnvironment.getEnvironment().createSession("hausa-intent-model.onnx")
+```
+
+---
+
+## Wrap-up
+
+- Understanding why small models matter
+- Exploring Hausa as a case study for localisation
+- Fine-tuned DistilBERT for Hausa intent classification
+- Looked at quantization for enhanced efficiency
+- Saw a few deployment paths for Android mobile
+
+---
+
+## What Next
+
+- Experiment with your own dataset, whether in Hausa or other Nigerian language
+- 
